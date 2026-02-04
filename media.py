@@ -28,7 +28,7 @@ def main():
         print(f"  Media dei voti: {media}")
         print(f"  Voto massimo: {voto_max}")
         print(f"  Voto minimo: {voto_min}\n")
-        
+        #ciao
 
 
 if __name__ == "__main__":

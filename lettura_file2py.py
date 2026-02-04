@@ -6,12 +6,12 @@ def main():
     vendor = []
 
     #input("inserisci il mac adress -->")
-    for riga in righe[1:]:
-        print(riga)
+    for riga in righe[1:10]:
+        
         campi = riga.split(",")
         mac_adress.append(campi[0])
         vendor.append(campi[1])
-        print(campi)
+        
     print(mac_adress)
    
     mac = input("Inserisci il MAC adress --> ").upper()
